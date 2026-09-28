@@ -4,6 +4,7 @@
 {
   "description": "Maths student",
   "interests": [
+    "Hight-level maths"
     "full-stack development",
     "reverse engineering",
     "embedded systems",
