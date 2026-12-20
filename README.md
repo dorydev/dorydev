@@ -1,6 +1,8 @@
-<h1>Hello, World! 🌍 I'm Doriane 👋</h1>
+<h1>Hello, World! 🌍 </h1>
 
-currently:
+I'm a maths student who wants to be astrophysicist 🪐
+
+Currently:
 
 - 📐 math student @ Sorbonne Université
 - 🧮 quant R&D (part-time)
